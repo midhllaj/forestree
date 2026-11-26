@@ -1,0 +1,11 @@
+# local editor / assistant config
+.claude/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# dependencies (none today, just in case)
+node_modules/
